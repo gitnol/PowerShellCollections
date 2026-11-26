@@ -270,6 +270,7 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | ------ | --- | ------------ |
 | [Get-WebHeaders.ps1](scripts/network/diagnostics/Get-WebHeaders.ps1) |  | Liest HTTP Response-Header und Statuscode aus. |
 | [Show-NetConnections.ps1](scripts/network/diagnostics/Show-NetConnections.ps1) |  | Zeigt aktive TCP/UDP-Verbindungen inkl. Prozessinformationen, ähnlich netstat -anob. |
+| [Show-NetTop.ps1](scripts/network/diagnostics/Show-NetTop.ps1) |  | NetTop 1.1 - zeigt live, welche Programme und welche Ziel-IPs wie viele Daten senden und empfangen. |
 | [Test-Port.ps1](scripts/network/diagnostics/Test-Port.ps1) |  | Prueft einen TCP-Port mit einstellbarem Zeitlimit. |
 
 ## `scripts/network/firewall/`
