@@ -2,7 +2,7 @@
 
 <!-- Automatisch erzeugt von tools/Build-ScriptIndex.ps1 - nicht von Hand bearbeiten. -->
 
-153 Skripte. 153 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
+156 Skripte. 156 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
 
 | Markierung | Bedeutung |
 | ---------- | --------- |
@@ -421,6 +421,12 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | [Get-RemoteRegistryValue.ps1](scripts/windows/registry/Get-RemoteRegistryValue.ps1) |  | Liest einen Registry-Wert von allen Domaenenrechnern aus, die sich zuletzt angemeldet haben. |
 | [Test-RemoteRegistry.ps1](scripts/windows/registry/Test-RemoteRegistry.ps1) |  | Prueft, ob der Remote-Registry-Zugriff auf einen Rechner ueberhaupt moeglich ist, und richtet ihn auf Wunsch ein. |
 
+## `scripts/windows/remote-desktop/`
+
+| Skript | | Beschreibung |
+| ------ | --- | ------------ |
+| [Enable-RemoteDesktop.ps1](scripts/windows/remote-desktop/Enable-RemoteDesktop.ps1) |  | Aktiviert RDP auf einem oder mehreren Remote-Rechnern per WinRM, legt eigene Firewall-Regeln an und prueft, ob der Port lauscht und von hier erreichbar ist. |
+
 ## `scripts/windows/scheduled-tasks/`
 
 | Skript | | Beschreibung |
@@ -497,6 +503,12 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | Skript | | Beschreibung |
 | ------ | --- | ------------ |
 | [Set-TeamViewerAccess.Tests.ps1](tests/applications/teamviewer/Set-TeamViewerAccess.Tests.ps1) |  | Regressionstest fuer K1 (docs/KNOWN_ISSUES.md): Modulimport vor begin/process macht beide Bloecke zu gewoehnlichen Befehlsaufruefen, der Skriptrumpf laeuft nie. |
+
+## `tests/windows/remote-desktop/`
+
+| Skript | | Beschreibung |
+| ------ | --- | ------------ |
+| [Enable-RemoteDesktop.Tests.ps1](tests/windows/remote-desktop/Enable-RemoteDesktop.Tests.ps1) |  | Tests fuer Enable-RemoteDesktop.ps1 ohne echte Zielrechner: Test-WSMan und Invoke-Command sind gemockt, der TCP-Test laeuft gegen nicht aufloesbare .invalid-Namen. |
 
 ## `tools/`
 
