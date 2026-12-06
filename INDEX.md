@@ -2,7 +2,7 @@
 
 <!-- Automatisch erzeugt von tools/Build-ScriptIndex.ps1 - nicht von Hand bearbeiten. -->
 
-156 Skripte. 156 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
+157 Skripte. 157 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
 
 | Markierung | Bedeutung |
 | ---------- | --------- |
@@ -474,6 +474,7 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 
 | Skript | | Beschreibung |
 | ------ | --- | ------------ |
+| [Build-PatchedIso.ps1](scripts/windows/updates/Build-PatchedIso.ps1) |  | Integriert ein kumulatives Update (.msu) in alle Indizes der install.wim einer Windows-Server-ISO und baut daraus eine neue bootfaehige ISO (BIOS + UEFI). |
 | [Get-InstalledUpdatesFromEventLog.ps1](scripts/windows/updates/Get-InstalledUpdatesFromEventLog.ps1) |  | Liest die Installationshistorie von Windows-Updates aus dem Systemprotokoll. |
 
 ## `scripts/windows/wmi/`
