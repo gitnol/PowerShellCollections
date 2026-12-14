@@ -2,7 +2,7 @@
 
 <!-- Automatisch erzeugt von tools/Build-ScriptIndex.ps1 - nicht von Hand bearbeiten. -->
 
-157 Skripte. 157 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
+159 Skripte. 159 mit `.SYNOPSIS` (100%), 0 weitere mit einer Kurzbeschreibung aus dem ersten Kommentar.
 
 | Markierung | Bedeutung |
 | ---------- | --------- |
@@ -375,6 +375,12 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | [Clear-OldTempFiles.ps1](scripts/windows/cleanup/Clear-OldTempFiles.ps1) |  | Ultimate Windows Cleanup Tool v4.0 (Fixed) - Stabile Version |
 | [Profile-Cleanup.ps1](scripts/windows/cleanup/Profile-Cleanup.ps1) |  | Findet verwaiste und alte Windows-Benutzerprofile anhand des letzten Logins und loescht sie (mit WhatIf/Confirm). |
 
+## `scripts/windows/desktop/dated-temp-folder/`
+
+| Skript | | Beschreibung |
+| ------ | --- | ------------ |
+| [New-DatedTempFolder.ps1](scripts/windows/desktop/dated-temp-folder/New-DatedTempFolder.ps1) |  | Legt einen Tagesordner JJJJ\MM\TT unter C:\Temp (oder -Basis) an, falls noch nicht vorhanden, und oeffnet ihn im Explorer. |
+
 ## `scripts/windows/desktop/window-cascade/`
 
 | Skript | | Beschreibung |
@@ -450,7 +456,7 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | [Get-LoggedInUsersCim.ps1](scripts/windows/sessions/Get-LoggedInUsersCim.ps1) | `def` | Ermittelt die angemeldeten Benutzer mehrerer Rechner ueber CIM-Sessions und unterscheidet Konsole von RDP. |
 | [Get-LoggedInUsersInvokeCommand.ps1](scripts/windows/sessions/Get-LoggedInUsersInvokeCommand.ps1) |  | Ermittelt die angemeldeten Benutzer mehrerer Rechner per Invoke-Command und unterscheidet Konsole von RDP. |
 | [Get-UserIdleTime.ps1](scripts/windows/sessions/Get-UserIdleTime.ps1) |  | Ermittelt, wie lange der angemeldete Benutzer keine Eingabe mehr gemacht hat. |
-| [Get-WorkstationUnlockEvents.ps1](scripts/windows/sessions/Get-WorkstationUnlockEvents.ps1) |  | Sammelt Sperr- und Entsperrvorgaenge von Arbeitsplaetzen aus dem Sicherheitsprotokoll. |
+| [Get-WorkstationUnlockEvents.ps1](scripts/windows/sessions/Get-WorkstationUnlockEvents.ps1) |  | Sammelt Sperr- und Entsperrvorgaenge sowie An- und Abmeldungen eines Rechners aus dem Sicherheitsprotokoll. |
 | [RemoteSessionLock.psm1](scripts/windows/sessions/RemoteSessionLock.psm1) |  | Zeigt die angemeldeten Benutzersitzungen und ihren Sperrzustand an. |
 | [Test-IdleSession.ps1](scripts/windows/sessions/Test-IdleSession.ps1) |  | Stellt fest, ob auf einem Rechner alle Sitzungen im Leerlauf sind - ohne GetLastInputInfo. |
 | [UserSessionFunctions.ps1](scripts/windows/sessions/UserSessionFunctions.ps1) |  | Funktionsbibliothek zum Auflisten und Abmelden von Remote-Sitzungen. |
@@ -476,6 +482,7 @@ Davon 32 nebenwirkungsfrei, 0 mit Syntaxfehlern.
 | ------ | --- | ------------ |
 | [Build-PatchedIso.ps1](scripts/windows/updates/Build-PatchedIso.ps1) |  | Integriert ein kumulatives Update (.msu) in alle Indizes der install.wim einer Windows-Server-ISO und baut daraus eine neue bootfaehige ISO (BIOS + UEFI). |
 | [Get-InstalledUpdatesFromEventLog.ps1](scripts/windows/updates/Get-InstalledUpdatesFromEventLog.ps1) |  | Liest die Installationshistorie von Windows-Updates aus dem Systemprotokoll. |
+| [Invoke-DomainWindowsUpdate.ps1](scripts/windows/updates/Invoke-DomainWindowsUpdate.ps1) |  | Sucht und installiert Windows Updates parallel auf den Online-Rechnern der Domäne (Standard: nur Server), verfolgt den Installationsstatus, fragt Neustarts einzeln ab und prüft die Rückkehr per Uptime. |
 
 ## `scripts/windows/wmi/`
 
